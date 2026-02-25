@@ -243,7 +243,8 @@ The Beyond represents everything outside the screen — the stories, emotions, a
 
       <div className="contact-box">
         <p>I'm always open to collaborations or a friendly chat! 😊 Reach out:</p>
-        <a href="mailto:sanafarhat005@gmail.com" className="contact-link">sanafarhat005@gmail.com</a><br/>
+        <a href="mailto:sanafarhat005@gmail.com?subject=Hello Sana&body=Hi Sana, I visited your blog..."
+         className="contact-link">sanafarhat005@gmail.com</a>
         <a href="https://www.linkedin.com/in/sana-farhat-syed-80132a298" className="contact-link" target="_blank" rel="noopener noreferrer">LinkedIn</a>
       </div>
     </div>
